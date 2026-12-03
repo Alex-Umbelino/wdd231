@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Veja os jogos recomendados para você no Alex Games, de acordo com a plataforma e o gênero que você escolheu.">
+    <meta name="author" content="Luiz Alex Umbelino">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Suas recomendações | Alex Games">
+    <meta property="og:description" content="Veja os jogos recomendados para você no Alex Games, de acordo com a plataforma e o gênero que você escolheu.">
+    <meta property="og:image" content="https://alex-umbelino.github.io/wdd231/projeto-final/imagens/logo_games.png">
+    <meta property="og:url" content="https://alex-umbelino.github.io/wdd231/projeto-final/resultado.html">
+
+    <link rel="icon" href="imagens/logo_games.png" type="image/png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+    <title>Alex Games-Recomendações</title>
+    <link rel="stylesheet" href="estilos/stylle.css">
+    <link rel="stylesheet" href="estilos/responsivo.css">
+    <script src="scripts/script.js" type="module"></script>
+</head>
+
+<body>
+
+    <header class="topo">
+        <nav class="container">
+            <a class="aTopo" href="index.html">
+                <img class="imgLogo" src="imagens/logo_games.png" alt="Logo Alex Games" width="80" height="80">
+                <span>Alex Games|Resultado</span>
+            </a>
+
+            <button class="btnMenu" aria-label="Abrir menu" aria-expanded="false">☰</button>
+
+            <ul class="aTopo menu">
+                <li><a href="index.html">Início</a></li>
+                <li><a href="lista-jogos.html">Lista de jogos</a></li>
+                <li><a href="buscar.html">Buscar jogos</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="resultadoPesquisa">
+
+            <h1>Resultado da sua busca</h1>
+
+            <!-- O JS (resultado.js) preenche esta área com os dados do localStorage -->
+            <div id="areaResultado" aria-live="polite">
+                <p>Carregando recomendações...</p>
+            </div>
+
+            <p class="avisoEmail">Assim que tivermos um servidor, enviaremos suas recomendações por e-mail! :)</p>
+
+            <div class="botoesResultado">
+                <a href="buscar.html" class="botao">Fazer nova busca</a>
+                <a href="index.html" class="botao botaoSecundario">Voltar para o início</a>
+            </div>
+
+        </section>
+    </main>
+
+    <footer>
+        <div class="footerPai">
+
+            <div class="ajusteFooter">
+                <a href="index.html">
+                    <img class="imgLogo" src="imagens/logo_games.png" alt="Logo Alex Games" width="80" height="80" loading="lazy">
+                </a>
+                <h2>Alex Games</h2>
+            </div>
+
+            <div class="ajusteFooter">
+                <h2>Acesse as plataformas</h2>
+                <ul>
+                    <li><a target="_blank" rel="noopener noreferrer" href="https://store.playstation.com/pt-br/">PlayStation</a></li>
+                    <li><a target="_blank" rel="noopener noreferrer" href="https://www.xbox.com/pt-br">Xbox</a></li>
+                    <li><a target="_blank" rel="noopener noreferrer" href="https://www.nintendo.com/pt-br">Nintendo</a></li>
+                </ul>
+            </div>
+
+            <div class="ajusteFooter">
+                <h2>Sobre o projeto</h2>
+                <ul>
+                    
+                    <li><a target="_blank" rel="noopener noreferrer" href="#">Vídeo de demonstração</a></li>
+                    <li><a href="atribuicoes.html">Atribuições</a></li>
+                </ul>
+            </div>
+
+            <div class="ajusteFooter">
+                <h2>Nossa indicação da semana</h2>
+                <a href="https://www.youtube.com/watch?v=yF29baX-IsA" target="_blank" rel="noopener noreferrer">
+                 <img class="capaVideo" src="https://i.ytimg.com/vi/yF29baX-IsA/hqdefault.jpg" alt="Assistir ao vídeo de indicação da semana no YouTube" width="480" height="360" loading="lazy">
+                </a>
+            </div>
+
+        </div>
+
+        <p>&copy; 2026 Alex Games. Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>

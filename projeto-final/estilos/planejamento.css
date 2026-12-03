@@ -1,0 +1,196 @@
+/* GERAL */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Roboto", Arial, sans-serif;
+    font-weight: 400;
+    line-height: 1.6;
+    background-color: #f5ece3;
+    color: #1c1c1c;
+}
+
+h1,
+h2,
+.destaque,
+.exemploTitulo {
+    font-weight: 700;
+}
+
+
+/* TOPO */
+
+.topoPlano {
+    padding: 30px 20px;
+    background-color: #000000;
+    color: #ffffff;
+    text-align: center;
+}
+
+.topoPlano h1 {
+    margin: 0 0 5px;
+}
+
+.topoPlano p {
+    margin: 0;
+    color: #66aaff;
+}
+
+
+/* CONTEÚDO */
+
+.plano {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.plano section {
+    margin-bottom: 30px;
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.plano h2 {
+    margin: 0 0 15px;
+    padding: 10px;
+    background-color: #000000;
+    color: #ffffff;
+    text-align: center;
+    border-radius: 8px;
+}
+
+.destaque {
+    font-size: 1.8rem;
+    color: #145da9;
+}
+
+.plano a {
+    color: #145da9;
+}
+
+
+/* PALETA */
+
+.paleta {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 15px;
+}
+
+.cor p {
+    margin: 8px 0 0;
+    font-size: 0.95rem;
+}
+
+.amostra {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 80px;
+    border: 1px solid #1c1c1c;
+    border-radius: 8px;
+    font-weight: 700;
+}
+
+.amostraPreto {
+    background-color: #000000;
+    color: #ffffff;
+}
+
+.amostraBranco {
+    background-color: #ffffff;
+    color: #1c1c1c;
+}
+
+.amostraBege {
+    background-color: #f5ece3;
+    color: #1c1c1c;
+}
+
+.amostraGrafite {
+    background-color: #1c1c1c;
+    color: #ffffff;
+}
+
+.amostraAzul {
+    background-color: #2272cc;
+    color: #ffffff;
+}
+
+.amostraAzulEscuro {
+    background-color: #145da9;
+    color: #ffffff;
+}
+
+.amostraAzulClaro {
+    background-color: #66aaff;
+    color: #000000;
+}
+
+
+/* TIPOGRAFIA */
+
+.fonte {
+    margin-bottom: 15px;
+    padding: 15px;
+    background-color: #1c1c1c;
+    color: #ffffff;
+    border-radius: 8px;
+}
+
+.fonte p {
+    margin: 0;
+}
+
+.exemploTitulo {
+    font-size: 1.6rem;
+    color: #66aaff;
+}
+
+.exemploCorpo {
+    font-size: 1.2rem;
+    color: #66aaff;
+}
+
+
+/* WIREFRAMES */
+
+.wireframes {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.wireframes figure {
+    margin: 0;
+    text-align: center;
+}
+
+.wireframes img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    border: 1px solid #1c1c1c;
+}
+
+
+/* RODAPÉ */
+
+.rodapePlano {
+    padding: 20px;
+    background-color: #000000;
+    color: #ffffff;
+    text-align: center;
+}
+
+.rodapePlano a {
+    color: #66aaff;
+}

@@ -1,0 +1,142 @@
+@media screen and (max-width: 640px) {
+
+    body > header {
+        position: relative;
+        padding: 10px 15px;
+    }
+
+    .identidade img {
+        height: 50px;
+    }
+
+    .titulo .nome-site {
+        font-size: 1.4em;
+    }
+
+    #menu-button {
+        display: block;
+        padding: 8px 12px;
+        background: none;
+        border: none;
+        color: var(--branco);
+        font-size: 30px;
+        cursor: pointer;
+    }
+
+    nav ul {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        z-index: 10;
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    nav ul.open {
+        display: flex;
+    }
+
+    nav ul li {
+        width: 100%;
+        text-align: center;
+    }
+
+    #temaBotao {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        border-bottom: 3px solid #0000;
+        font-family: inherit;
+        line-height: 30px;
+    }
+
+    main {
+        padding: 0 12px;
+    }
+
+    .container {
+        flex-direction: column;
+    }
+
+    .eventos,
+    .clima,
+    .empresas {
+        margin: 5px 0;
+    }
+
+    #ajusteAssociacao {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 0 12px 20px;
+    }
+
+    #ajusteAssociacao > *,
+    fieldset {
+        min-width: 0;
+        min-inline-size: 0;
+    }
+
+    #ajusteAssociacao h1,
+    #ajusteAssociacao h2 {
+        font-size: 22px;
+        text-align: center;
+    }
+
+    input[type="text"],
+    input[type="tel"],
+    input[type="email"],
+    textarea {
+        font-size: 16px;
+    }
+
+    .radioAjuste {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 8px;
+    }
+
+    .radioAjuste label {
+        justify-content: center;
+        margin: 0;
+        padding: 10px;
+    }
+
+    #botaoInscreverSe {
+        width: 100%;
+        padding: 14px;
+    }
+
+    #botaoInscreverSe:hover {
+        transform: none;
+    }
+
+    .analisar {
+        padding: 8px 0;
+    }
+
+    dialog h2 {
+        padding-right: 40px;
+    }
+
+    #agradecimento {
+        padding: 20px 15px;
+    }
+
+    #agradecimento h1 {
+        font-size: 24px;
+    }
+
+    #ajusteRodape {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 10px;
+        text-align: center;
+    }
+
+    .rodape p {
+        overflow-wrap: anywhere;
+    }
+}
