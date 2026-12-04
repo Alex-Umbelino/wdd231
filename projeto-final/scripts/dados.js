@@ -10,7 +10,7 @@ export async function buscarJogos() {
             throw new Error(`Não foi possível acessar o JSON (status ${resposta.status}).`);
         }
 
-        const dados = await resposta.json();
+        const dados = await resposta.json(); //converte seu conteúdo JSON em um objeto JavaScript.
 
         return dados.jogos;
 
